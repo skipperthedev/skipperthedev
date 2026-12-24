@@ -4,11 +4,11 @@ I build things for Windows, games and sound, and I like software that is small, 
 
 ## Duskbar
 
-[<img src="https://raw.githubusercontent.com/acemakesgames/duskbar/main/docs/images/hero.jpg" alt="Duskbar: a notch, a large clock and a dock on a Windows desktop" width="100%">](https://github.com/acemakesgames/duskbar)
+[<img src="https://raw.githubusercontent.com/skipperthedev/duskbar/main/docs/images/hero.jpg" alt="Duskbar: a notch, a large clock and a dock on a Windows desktop" width="100%">](https://github.com/skipperthedev/duskbar)
 
 A notch, a dock and a calmer Windows. Music, files, clipboard, widgets, and an AI that looks at your screen and shows you where to click. Free, and all of its source is open to read.
 
-**[See the project](https://github.com/acemakesgames/duskbar)** &nbsp;&nbsp; [Download](https://github.com/acemakesgames/duskbar/releases/latest) &nbsp;&nbsp; [Guide](https://github.com/acemakesgames/duskbar/blob/main/docs/GUIDE.md)
+**[See the project](https://github.com/skipperthedev/duskbar)** &nbsp;&nbsp; [Download](https://github.com/skipperthedev/duskbar/releases/latest) &nbsp;&nbsp; [Guide](https://github.com/skipperthedev/duskbar/blob/main/docs/GUIDE.md)
 
 | | |
 |---|---|
@@ -16,4 +16,4 @@ A notch, a dock and a calmer Windows. Music, files, clipboard, widgets, and an A
 | **Windows** | C#, .NET and WPF, PowerShell |
 | **Care taken** | Automated tests, signed updates, no tracking |
 
-Found a bug or have an idea? [Open an issue](https://github.com/acemakesgames/duskbar/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/skipperthedev/duskbar/issues).
